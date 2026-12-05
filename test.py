@@ -6,6 +6,7 @@ def main():
         print("YOu can't devine by 0")
     else:
         print(a / b)
+        print("sss")
 
 
 main()
