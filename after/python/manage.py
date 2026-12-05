@@ -2,6 +2,7 @@
 import os
 import sys
 
+
 def main():
     current_dir = os.path.dirname(os.path.abspath(__file__))
     if current_dir not in sys.path:
@@ -23,4 +24,6 @@ def main():
     execute_from_command_line(args)
 
 if __name__ == '__main__':
+    print("http://localhost:8000")
     main()
+
